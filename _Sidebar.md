@@ -1,4 +1,5 @@
 - [Home](https://github.com/fagnerlima/spring-specification-tools/wiki)
+- [Configuration](https://github.com/fagnerlima/spring-specification-tools/wiki/Configuration)
 - [SpecBuilder](https://github.com/fagnerlima/spring-specification-tools/wiki/SpecBuilder)
 - Spec Annotations
   - [SpecField](https://github.com/fagnerlima/spring-specification-tools/wiki/SpecField)
